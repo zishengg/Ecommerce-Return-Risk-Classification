@@ -1,0 +1,12 @@
+joblib
+matplotlib>=3.7
+nltk
+numpy
+pandas>=2.0
+plotly
+requests
+scikit-learn
+scipy
+streamlit>=1.51
+vaderSentiment
+xgboost
