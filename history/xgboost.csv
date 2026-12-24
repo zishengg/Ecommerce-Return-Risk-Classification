@@ -1,0 +1,4 @@
+Stage,Accuracy,Macro F1
+Baseline XGBoost,0.888,0.673
+Tuned XGBoost,0.940,0.777
+Negation correction,0.945,0.787
